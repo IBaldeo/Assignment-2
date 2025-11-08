@@ -1,0 +1,17 @@
+:root{
+  --bg:#0b0f12;
+  --muted:#9fb2c9;
+  --card:#0f1620;
+  --accent:#7bd389;
+}
+html,body{height:100%;}
+body{background:var(--bg); color:#e6eef6; font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial; padding-top:70px;}
+.navbar { background: transparent; }
+.site-hero{min-height:70vh; display:flex; align-items:center; color:#fff;}
+.site-hero .display-4{font-weight:600;}
+.lead.text-muted{color:var(--muted);}
+.card{background:var(--card); border:none; color:#dbe9fb;}
+.bg-dark-section{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));}
+footer a{color:inherit; opacity:.9;}
+/* Smooth scroll behavior */
+html { scroll-behavior: smooth; }
